@@ -5,6 +5,10 @@ Using this docker project is pretty simple.
 
 Your Symfony should be accessible at http://localhost
 
+## Timezone
+
+The default timezone is Europe/Paris. You can change it simply by editing the last line in /dockerfiles/apache/Dockerfile.
+
 ## Doctrine
 
 If you want to use doctrine in your application, you have to edit the following lines in parameters.yml :

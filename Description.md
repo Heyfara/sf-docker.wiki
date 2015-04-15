@@ -17,3 +17,11 @@ This folder is used to organize the different dockerfiles used in this project.
 This folder is used to store your persistent data. For example, it contains a mysql/ folder that will be used by the mysql container to store the database. The first time you start the containers, the folder is empty. But when you create your first database, everything will be added inside this folder.
 
 All your Symfony files should be put in the /volumes/www/ folder which is mapped to the root folder of the Apache container (/var/www/html/).
+
+## Containers
+
+* MySQL
+* Apache-PHP
+
+The MySQL container runs the mysql process.
+The Apache-PHP container runs the Apache/PHP processes. It is linked to the mysql container so you can easily use the database connection in your symfony application.
